@@ -1,16 +1,25 @@
-## Hi there 👋
+```
+                         __  _
+   ____ ___  ____ ______/ /_(_)___
+  / __ `__ \/ __ `/ ___/ __/ / __ \
+ / / / / / / /_/ / /  / /_/ / / / /
+/_/ /_/ /_/\__,_/_/   \__/_/_/ /_/
+```
 
-<!--
-**MartinQMelo/MartinQMelo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```console
+$ whoami
+Martin Quadros de Melo · Engenharia de Software @ UnB
 
-Here are some ideas to get you started:
+$ cat stack
+python  typescript  c  java  sql
+fastapi  nestjs  postgresql  docker  git  linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ ls projects/
+milani/      questões de C geradas por IA, validadas por execução real
+healthtech/  back-end com auth JWT, upload de arquivos e testes E2E
+sintoniza/   app de saúde mental · product owner
+
+$ █
+```
+
+[milani](https://github.com/TUTOR-IA-Makers/tutor-ia) · [healthtech](https://github.com/Diogo-Olivv/HealthTech) · [sintoniza](https://github.com/FGA0138-MDS-Ajax/2026.2-T03-Lamport) · [linkedin](https://www.linkedin.com/in/martin-melo-95a8a7322)
