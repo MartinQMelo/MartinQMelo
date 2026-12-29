@@ -23,7 +23,3 @@ $ █
 ```
 
 [milani](https://github.com/TUTOR-IA-Makers/tutor-ia) · [healthtech](https://github.com/Diogo-Olivv/HealthTech) · [sintoniza](https://github.com/FGA0138-MDS-Ajax/2026.2-T03-Lamport) · [linkedin](https://www.linkedin.com/in/martin-melo-95a8a7322)
-
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=MartinQMelo&show_icons=true)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=MartinQMelo&layout=compact)
